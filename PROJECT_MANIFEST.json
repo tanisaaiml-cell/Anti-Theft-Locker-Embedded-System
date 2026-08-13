@@ -1,0 +1,142 @@
+{
+  "project": "Anti-Theft Locker Embedded System",
+  "file_count": 34,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 166
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "bytes": 5652
+    },
+    {
+      "path": "arduino_code/AntiTheftLocker/AntiTheftLocker.ino",
+      "bytes": 5460
+    },
+    {
+      "path": "circuit_diagram/circuit_diagram.svg",
+      "bytes": 2004
+    },
+    {
+      "path": "circuit_diagram/wiring_table.md",
+      "bytes": 1133
+    },
+    {
+      "path": "dashboard/README.md",
+      "bytes": 643
+    },
+    {
+      "path": "dashboard/app.py",
+      "bytes": 3984
+    },
+    {
+      "path": "dashboard/data/events.json",
+      "bytes": 3
+    },
+    {
+      "path": "dashboard/requirements.txt",
+      "bytes": 44
+    },
+    {
+      "path": "dashboard/serial_bridge.py",
+      "bytes": 817
+    },
+    {
+      "path": "dashboard/static/app.js",
+      "bytes": 1522
+    },
+    {
+      "path": "dashboard/static/styles.css",
+      "bytes": 3113
+    },
+    {
+      "path": "dashboard/templates/index.html",
+      "bytes": 2611
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 1746
+    },
+    {
+      "path": "docs/COMPONENTS.md",
+      "bytes": 1877
+    },
+    {
+      "path": "docs/GITHUB_PROOF_PLAN.md",
+      "bytes": 1075
+    },
+    {
+      "path": "docs/IMPLEMENTATION_PLAN.md",
+      "bytes": 1411
+    },
+    {
+      "path": "docs/INTERVIEW_PREP.md",
+      "bytes": 2601
+    },
+    {
+      "path": "docs/SECURITY_LOGIC.md",
+      "bytes": 1041
+    },
+    {
+      "path": "docs/TESTING.md",
+      "bytes": 568
+    },
+    {
+      "path": "outputs/sample_serial_output.txt",
+      "bytes": 626
+    },
+    {
+      "path": "outputs/test_results.csv",
+      "bytes": 1132
+    },
+    {
+      "path": "reports/project_report.md",
+      "bytes": 2051
+    },
+    {
+      "path": "run_dashboard.bat",
+      "bytes": 163
+    },
+    {
+      "path": "run_dashboard.sh",
+      "bytes": 162
+    },
+    {
+      "path": "screenshots/README.md",
+      "bytes": 649
+    },
+    {
+      "path": "simulation/wokwi/README.md",
+      "bytes": 661
+    },
+    {
+      "path": "simulation/wokwi/diagram.json",
+      "bytes": 3044
+    },
+    {
+      "path": "simulation/wokwi/libraries.txt",
+      "bytes": 31
+    },
+    {
+      "path": "simulation/wokwi/sketch.ino",
+      "bytes": 5460
+    },
+    {
+      "path": "src/README.md",
+      "bytes": 195
+    },
+    {
+      "path": "src/locker_logic.h",
+      "bytes": 328
+    },
+    {
+      "path": "validate_project.py",
+      "bytes": 488
+    }
+  ]
+}

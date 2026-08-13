@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#0b0f14"/><style>text{font-family:Arial,sans-serif;fill:#eef4fa}.box{fill:#151b24;stroke:#56677d;stroke-width:2}.wire{stroke:#70e1b5;stroke-width:3;fill:none}.sub{fill:#9aa7b6;font-size:18px}.ttl{font-weight:bold;font-size:28px}.pin{fill:#c6d0db;font-size:16px}</style>
+<text x="50" y="55" class="ttl">Anti-Theft Locker — Functional Wiring Diagram</text>
+<rect x="430" y="180" rx="20" width="330" height="350" class="box"/><text x="505" y="230" class="ttl">Arduino UNO</text><text x="485" y="270" class="sub">Authentication + control logic</text>
+<rect x="50" y="120" rx="16" width="260" height="150" class="box"/><text x="105" y="175" class="ttl">4×4 Keypad</text><text x="85" y="215" class="sub">Rows D9–D6</text><text x="85" y="245" class="sub">Cols D5–D2</text>
+<rect x="50" y="410" rx="16" width="260" height="130" class="box"/><text x="90" y="465" class="ttl">16×2 I2C LCD</text><text x="83" y="510" class="sub">SDA A4 · SCL A5</text>
+<rect x="900" y="90" rx="16" width="250" height="120" class="box"/><text x="970" y="145" class="ttl">Servo</text><text x="960" y="180" class="sub">Signal D10</text>
+<rect x="900" y="270" rx="16" width="250" height="110" class="box"/><text x="965" y="325" class="ttl">Buzzer</text><text x="960" y="357" class="sub">D11 → alarm</text>
+<rect x="900" y="440" rx="16" width="250" height="140" class="box"/><text x="955" y="495" class="ttl">Status LEDs</text><text x="940" y="535" class="sub">Red D12 · Green D13</text><text x="975" y="563" class="sub">220Ω each</text>
+<path d="M310 195 H430" class="wire"/><path d="M310 475 H430" class="wire"/><path d="M760 240 H850 V150 H900" class="wire"/><path d="M760 330 H900" class="wire"/><path d="M760 450 H850 V510 H900" class="wire"/>
+<text x="52" y="650" class="pin">Power: LCD/servo to 5V, all grounds common. Real high-current actuator: external supply + common GND.</text></svg>

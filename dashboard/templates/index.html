@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Anti-Theft Locker Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><p class="eyebrow">EMBEDDED SECURITY MONITOR</p><h1>Anti-Theft Locker Dashboard</h1></div>
+      <div class="live"><span></span> LIVE</div>
+    </header>
+
+    <section class="metrics">
+      <article class="card"><p>Locker</p><h2 id="lockState">—</h2><small>Servo-controlled access</small></article>
+      <article class="card"><p>Alarm</p><h2 id="alarmState">—</h2><small>3-attempt security trigger</small></article>
+      <article class="card"><p>Failed attempts</p><h2 id="attempts">0 / 3</h2><small>Resets after valid access</small></article>
+      <article class="card"><p>Data source</p><h2 id="source">Demo mode</h2><small>Demo or Arduino serial bridge</small></article>
+    </section>
+
+    <section class="grid">
+      <article class="panel status-panel">
+        <div class="panel-head"><h3>Locker status</h3><span id="statusPill" class="pill">Checking</span></div>
+        <div class="locker-visual">
+          <div id="door" class="door"><span>LOCKER</span><div class="handle"></div></div>
+          <div><p class="label">Last event</p><h3 id="lastEvent">System ready</h3><p class="muted">Dashboard polls the API every second.</p></div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head"><h3>Demo controls</h3><span class="pill neutral">No hardware needed</span></div>
+        <p class="muted">Use these buttons to demonstrate the dashboard before connecting an Arduino.</p>
+        <div class="controls">
+          <button data-action="correct">Correct password</button>
+          <button data-action="wrong">Wrong password</button>
+          <button data-action="alarm">Trigger alarm</button>
+          <button data-action="lock">Lock</button>
+          <button data-action="unlock">Unlock</button>
+          <button data-action="reset">Reset state</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel events">
+      <div class="panel-head"><h3>Security event log</h3><span class="pill neutral">Latest 30</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Time (UTC)</th><th>Event</th><th>Message</th><th>Source</th></tr></thead><tbody id="eventRows"></tbody></table></div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

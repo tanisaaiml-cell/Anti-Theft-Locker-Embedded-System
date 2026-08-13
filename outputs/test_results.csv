@@ -1,0 +1,14 @@
+Test ID,Input condition,Expected output,Pass/Fail criteria
+T01,Correct password 2580 + #,Access Granted; servo 90°; green LED ON; attempts reset,PASS when all occur
+T02,Wrong password 1111 + #,Access Denied; red LED; attempts = 1,PASS when locker stays locked
+T03,3 consecutive wrong passwords,Alarm + lockout; locker remains locked,PASS when buzzer starts after third failure
+T04,Press # with no digits,No Password prompt,PASS when no authentication occurs
+T05,Enter digits then A,Input cleared,PASS when masked line clears
+T06,Enter 2580 then #,Submit authentication,PASS when granted
+T07,Press B while unlocked,Servo returns to 0°,PASS when locked
+T08,Correct password,Servo moves to 90°,PASS when unlocked
+T09,Wait 7 seconds after unlock,Automatic lock,PASS when servo returns to 0°
+T10,Third wrong attempt,Buzzer + flashing red LED,PASS when alarm activates
+T11,Wrong attempts then valid password,Attempt counter resets to 0,PASS when reset
+T12,Power restart,Boot locked and asks password,PASS when secure default state
+T13,Rapid key presses,No crash / buffer max 8 digits,PASS when system remains responsive

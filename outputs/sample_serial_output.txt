@@ -1,0 +1,7 @@
+{"type":"BOOT","message":"System initialized and locker secured","attempts":0,"locked":true}
+{"type":"ACCESS_DENIED","message":"Incorrect password","attempts":1,"locked":true}
+{"type":"ACCESS_DENIED","message":"Incorrect password","attempts":2,"locked":true}
+{"type":"ACCESS_GRANTED","message":"Correct password - locker unlocked","attempts":0,"locked":false}
+{"type":"LOCKED","message":"Auto-lock timeout reached","attempts":0,"locked":true}
+{"type":"ALARM","message":"Three wrong attempts - temporary lockout","attempts":3,"locked":true}
+{"type":"LOCKOUT_END","message":"Temporary lockout ended","attempts":0,"locked":true}

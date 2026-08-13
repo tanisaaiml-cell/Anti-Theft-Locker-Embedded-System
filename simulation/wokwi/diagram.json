@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "author": "Tanisa Das",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 20,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "keypad",
+      "top": -20,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 260,
+      "left": 20,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 260,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz1",
+      "top": 130,
+      "left": 520,
+      "attrs": {
+        "volume": "0.2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red",
+      "top": 250,
+      "left": 550,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "green",
+      "top": 330,
+      "left": 550,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 255,
+      "left": 625,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 335,
+      "left": 625,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:9",
+      "keypad:R1",
+      "green",
+      []
+    ],
+    [
+      "uno:8",
+      "keypad:R2",
+      "green",
+      []
+    ],
+    [
+      "uno:7",
+      "keypad:R3",
+      "green",
+      []
+    ],
+    [
+      "uno:6",
+      "keypad:R4",
+      "green",
+      []
+    ],
+    [
+      "uno:5",
+      "keypad:C1",
+      "blue",
+      []
+    ],
+    [
+      "uno:4",
+      "keypad:C2",
+      "blue",
+      []
+    ],
+    [
+      "uno:3",
+      "keypad:C3",
+      "blue",
+      []
+    ],
+    [
+      "uno:2",
+      "keypad:C4",
+      "blue",
+      []
+    ],
+    [
+      "uno:10",
+      "servo1:PWM",
+      "orange",
+      []
+    ],
+    [
+      "uno:5V",
+      "servo1:V+",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "servo1:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:11",
+      "buzz1:1",
+      "purple",
+      []
+    ],
+    [
+      "buzz1:2",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:12",
+      "red:A",
+      "red",
+      []
+    ],
+    [
+      "red:C",
+      "r1:1",
+      "green",
+      []
+    ],
+    [
+      "r1:2",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:13",
+      "green:A",
+      "green",
+      []
+    ],
+    [
+      "green:C",
+      "r2:1",
+      "green",
+      []
+    ],
+    [
+      "r2:2",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:A4",
+      "lcd1:SDA",
+      "blue",
+      []
+    ],
+    [
+      "uno:A5",
+      "lcd1:SCL",
+      "yellow",
+      []
+    ],
+    [
+      "uno:5V",
+      "lcd1:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd1:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
